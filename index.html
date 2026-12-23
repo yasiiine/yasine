@@ -4,34 +4,101 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#080d0b">
-<meta name="description" content="حمّل تطبيق YASINE TV لمتابعة كرة القدم من هاتفك.">
-<title>YASINE TV — تحميل التطبيق</title>
+<meta name="description" content="YASINE TV — صفحة التطبيق الرسمية، معلومات ومميزات وروابط التحميل الرسمية عند توفرها.">
+<title>YASINE TV — التطبيق الرسمي</title>
 <style>
-:root{color-scheme:dark;--bg:#080d0b;--panel:#111a15;--line:#26362c;--green:#b8f34a;--muted:#a7b4aa}
-*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 0%,#233c27 0,transparent 48%),var(--bg);color:#f5f8f4;font-family:Tahoma,Arial,sans-serif;display:flex;flex-direction:column}
-header{height:76px;border-bottom:1px solid #ffffff12;display:flex;align-items:center}.wrap{width:min(980px,90%);margin:auto}.brand{display:flex;align-items:center;gap:11px;font-size:21px;font-weight:900;letter-spacing:.4px}.mark{width:42px;height:42px;border-radius:13px;background:var(--green);color:#10200d;display:grid;place-items:center;font-size:23px}.brand span{color:var(--green)}
-main{flex:1;display:grid;place-items:center;padding:56px 0}.download-card{width:min(650px,100%);text-align:center;background:linear-gradient(155deg,#17251b,#101713 70%);border:1px solid #314638;border-radius:28px;padding:clamp(28px,6vw,54px);box-shadow:0 25px 90px #0006}
-.app-icon{width:112px;height:112px;margin:0 auto 22px;border-radius:29px;background:linear-gradient(145deg,#c8ff61,#81c92d);color:#11200c;display:grid;place-items:center;font-size:57px;box-shadow:0 12px 35px #a5ed3c30}
-.kicker{color:var(--green);font-size:12px;font-weight:800;letter-spacing:2px}.title{font-size:clamp(34px,7vw,51px);margin:9px 0 5px;font-weight:900}.subtitle{color:var(--muted);font-size:16px;margin:0 auto;max-width:460px;line-height:1.9}
-.download{display:inline-flex;justify-content:center;align-items:center;gap:12px;margin:28px 0 14px;padding:16px 27px;border-radius:14px;background:var(--green);color:#101b0d;font-weight:900;font-size:17px;text-decoration:none;min-width:230px;transition:.2s}
-.download:hover{transform:translateY(-2px);filter:brightness(1.06)}.download.disabled{opacity:.55;cursor:not-allowed;pointer-events:none}
-.meta{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;color:#b7c4ba;font-size:12px;margin-top:12px}.meta span:before{content:"•";color:var(--green);margin-left:7px}
-.notice{margin:24px auto 0;padding:12px 15px;border-radius:12px;background:#ffffff08;color:#c0ccc2;font-size:12px;max-width:460px;line-height:1.8}
-footer{text-align:center;padding:23px 0;border-top:1px solid #ffffff12;color:#819087;font-size:12px}
-@media(max-width:480px){main{padding:35px 0}.download-card{border-radius:22px}.app-icon{width:94px;height:94px;font-size:48px}}
+:root{color-scheme:dark;--bg:#080d0b;--panel:#111a15;--panel2:#16231a;--line:#2b3d30;--green:#b8f34a;--muted:#a7b4aa;--white:#f5f8f4}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 50% -10%,#29452c 0,transparent 42%),var(--bg);color:var(--white);font-family:Tahoma,Arial,sans-serif;line-height:1.8}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,90%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#080d0beF;backdrop-filter:blur(14px);border-bottom:1px solid #ffffff14}
+.nav{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:900;white-space:nowrap}.mark{width:42px;height:42px;border-radius:13px;background:var(--green);color:#10200d;display:grid;place-items:center;font-size:23px}.brand span{color:var(--green)}
+nav{display:flex;gap:19px;align-items:center;color:#c4d0c5;font-size:13px}nav a:hover{color:var(--green)}
+.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:12px;padding:11px 18px;background:var(--green);color:#101b0d;font-weight:900}
+.hero{padding:85px 0 65px;text-align:center}.pill{display:inline-block;border:1px solid #8fc63e66;background:#b8f34a12;color:var(--green);border-radius:99px;padding:5px 14px;font-size:12px;font-weight:800}
+.hero-icon{width:108px;height:108px;margin:23px auto 18px;border-radius:30px;background:linear-gradient(145deg,#d0ff75,#83c92e);display:grid;place-items:center;color:#10200d;font-size:55px;box-shadow:0 15px 45px #a5ed3c24}
+h1{font-size:clamp(38px,7vw,66px);line-height:1.15;margin:12px 0}.accent{color:var(--green)}.lead{max-width:700px;margin:15px auto 25px;color:var(--muted);font-size:17px}
+.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.btn.secondary{background:#ffffff0c;border:1px solid var(--line);color:var(--white)}.btn.disabled{opacity:.55;cursor:not-allowed}
+.meta{display:flex;justify-content:center;gap:22px;flex-wrap:wrap;color:#b7c4ba;font-size:13px;margin-top:25px}.meta span:before{content:"✓";color:var(--green);margin-left:7px}
+section{padding:66px 0}.section-head{text-align:center;max-width:690px;margin:0 auto 34px}.eyebrow{color:var(--green);font-size:12px;font-weight:900;letter-spacing:1px}.section-head h2{font-size:clamp(27px,4vw,39px);margin:7px 0}.section-head p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.feature,.step,.faq,.download-card,.visual{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:19px;padding:23px}
+.feature .ico{font-size:26px;color:var(--green)}.feature h3,.step h3{margin:8px 0 5px;font-size:18px}.feature p,.step p{margin:0;color:var(--muted);font-size:14px}
+.visuals{display:grid;grid-template-columns:1fr 1fr;gap:18px}.visual{min-height:190px;display:flex;flex-direction:column;justify-content:flex-end;background:radial-gradient(circle at 50% 30%,#345a32,#17251b 60%);overflow:hidden}.visual .screen{border:1px solid #ffffff2b;border-radius:13px;background:#0b130e;padding:14px;margin-bottom:18px;min-height:95px}.screen-line{height:8px;border-radius:10px;background:#314b35;margin:8px 0}.screen-line.short{width:55%}.screen-pills{display:flex;gap:7px}.screen-pills i{display:block;width:42px;height:25px;border-radius:6px;background:#b8f34a33}.visual strong{font-size:18px}.visual small{color:var(--muted)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.num{color:var(--green);font-size:25px;font-weight:900}
+.download-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.download-card{display:flex;align-items:center;gap:17px}.app-mini{width:58px;height:58px;flex:0 0 58px;border-radius:16px;background:var(--green);color:#10200d;display:grid;place-items:center;font-size:28px}.download-card h3{margin:0}.download-card p{margin:2px 0 0;color:var(--muted);font-size:13px}.download-card .btn{margin-right:auto;white-space:nowrap}
+.faqs{max-width:820px;margin:auto;display:grid;gap:11px}.faq h3{font-size:16px;margin:0 0 5px}.faq p{font-size:14px;color:var(--muted);margin:0}
+.notice{margin:22px auto 0;padding:13px 17px;border-radius:12px;background:#ffffff08;color:#b8c5ba;font-size:12px;max-width:760px;text-align:center}
+footer{border-top:1px solid #ffffff14;padding:28px 0;color:#87958a;font-size:12px;text-align:center}footer a{color:var(--green)}
+@media(max-width:800px){nav{display:none}.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.hero{padding:58px 0 42px}.grid,.visuals,.steps,.download-grid{grid-template-columns:1fr}.download-card{flex-wrap:wrap}.download-card .btn{margin:10px 0 0;width:100%}section{padding:48px 0}.lead{font-size:15px}}
 </style>
 </head>
 <body>
-<header><div class="wrap"><div class="brand"><div class="mark">⚽</div>YASINE <span>TV</span></div></div></header>
-<main><section class="download-card" aria-labelledby="app-title">
-<div class="app-icon">⚽</div>
-<div class="kicker">OFFICIAL APP</div>
-<h1 class="title" id="app-title">YASINE TV</h1>
-<p class="subtitle">تطبيقك لمتابعة عالم كرة القدم. حمّل التطبيق على هاتفك واستمتع بتجربة سهلة وبسيطة.</p>
-<a class="download disabled" href="#" aria-disabled="true">↓　التحميل قريباً</a>
-<div class="meta"><span>Android</span><span>ملف APK</span><span>تحميل مجاني</span></div>
-<p class="notice">سيتم تفعيل زر التحميل فور نشر النسخة الرسمية من التطبيق.</p>
-</section></main>
-<footer>© 2026 YASINE TV — جميع الحقوق محفوظة</footer>
+<header><div class="wrap nav">
+<a class="brand" href="#top"><span class="mark">⚽</span>YASINE <span>TV</span></a>
+<nav aria-label="التنقل الرئيسي"><a href="#about">عن التطبيق</a><a href="#features">المميزات</a><a href="#screenshots">صور توضيحية</a><a href="#install">طريقة الاستخدام</a><a href="#download">التحميل</a></nav>
+<a class="nav-cta" href="#download">التطبيق</a>
+</div></header>
+<main id="top">
+<section class="hero wrap">
+<span class="pill">مرحباً بك في YASINE TV</span>
+<div class="hero-icon">⚽</div>
+<div class="eyebrow">تجربة رياضية منظمة</div>
+<h1>YASINE <span class="accent">TV</span></h1>
+<p class="lead">منصة بواجهة بسيطة تساعدك على استكشاف محتوى كرة القدم والقنوات والمعلومات الرياضية من مكان واحد. سيتم نشر روابط التطبيق الرسمية عند جاهزيتها.</p>
+<div class="actions"><a class="btn" href="#download">تابع حالة التحميل ↓</a><a class="btn secondary" href="#features">اكتشف المميزات</a></div>
+<div class="meta"><span>واجهة عربية</span><span>تصميم متوافق مع الهاتف</span><span>Android عند توفر النسخة</span></div>
+</section>
+<section id="about"><div class="wrap">
+<div class="section-head"><div class="eyebrow">عن التطبيق</div><h2>كل ما يهمك عن كرة القدم</h2><p>يهدف YASINE TV إلى تقديم تجربة واضحة وسهلة، مع تنظيم المحتوى الرياضي وإتاحة الوصول إلى المعلومات بسرعة.</p></div>
+<div class="grid">
+<article class="feature"><div class="ico">⚽</div><h3>محتوى رياضي</h3><p>تابع أخبار كرة القدم والمعلومات الرياضية في واجهة منظمة.</p></article>
+<article class="feature"><div class="ico">▦</div><h3>تنظيم بسيط</h3><p>أقسام واضحة تساعدك على الوصول إلى المحتوى بسهولة.</p></article>
+<article class="feature"><div class="ico">⌕</div><h3>وصول سريع</h3><p>تصميم يسهّل التنقل والبحث داخل أقسام الموقع.</p></article>
+</div>
+</div></section>
+<section id="features"><div class="wrap">
+<div class="section-head"><div class="eyebrow">المميزات</div><h2>مصمم لسهولة الاستخدام</h2><p>واجهة خفيفة ومتجاوبة على مختلف أحجام الشاشات.</p></div>
+<div class="grid">
+<article class="feature"><div class="ico">01</div><h3>واجهة واضحة</h3><p>تصميم عربي بسيط مع قوائم مرتبة.</p></article>
+<article class="feature"><div class="ico">02</div><h3>تصفح مريح</h3><p>أقسام منظمة للوصول إلى المعلومات دون تعقيد.</p></article>
+<article class="feature"><div class="ico">03</div><h3>تحديثات رسمية</h3><p>سيتم الإعلان عن الإصدارات والروابط عبر هذه الصفحة.</p></article>
+</div>
+</div></section>
+<section id="screenshots"><div class="wrap">
+<div class="section-head"><div class="eyebrow">نظرة من الداخل</div><h2>واجهة مباشرة، بدون تشتيت</h2><p>هذه معاينات تصميمية توضيحية للموقع وليست لقطات من إصدار تطبيق منشور.</p></div>
+<div class="visuals">
+<div class="visual"><div class="screen"><div class="screen-pills"><i></i><i></i><i></i></div><div class="screen-line"></div><div class="screen-line short"></div></div><strong>الأقسام الرياضية</strong><small>تنظيم واضح للمحتوى</small></div>
+<div class="visual"><div class="screen"><div class="screen-line short"></div><div class="screen-line"></div><div class="screen-pills"><i></i><i></i></div><div class="screen-line"></div></div><strong>واجهة سهلة</strong><small>تصفح مريح على الهاتف</small></div>
+</div>
+</div></section>
+<section id="install"><div class="wrap">
+<div class="section-head"><div class="eyebrow">طريقة الاستخدام</div><h2>ثلاث خطوات بسيطة</h2><p>عند صدور النسخة الرسمية، ستجد هنا إرشاداتها وروابطها المعتمدة.</p></div>
+<div class="steps">
+<article class="step"><div class="num">01</div><h3>تحقق من المصدر</h3><p>استخدم رابط التحميل المنشور في هذه الصفحة أو في قناة رسمية موثوقة.</p></article>
+<article class="step"><div class="num">02</div><h3>راجع معلومات الإصدار</h3><p>تأكد من توافق التطبيق مع جهازك ومن سلامة ملف التثبيت ومصدره.</p></article>
+<article class="step"><div class="num">03</div><h3>اتبع تعليمات المطوّر</h3><p>اتبع تعليمات التثبيت والاستخدام المرفقة مع الإصدار الرسمي.</p></article>
+</div>
+</div></section>
+<section id="download"><div class="wrap">
+<div class="section-head"><div class="eyebrow">التحميل الرسمي</div><h2>حمّل نسختك عند توفرها</h2><p>روابط التحميل الرسمية ستظهر هنا بعد تجهيز التطبيق والتحقق من ملفات التوزيع.</p></div>
+<div class="download-grid">
+<article class="download-card"><div class="app-mini">⚽</div><div><h3>YASINE TV</h3><p>Android · APK · لم يُنشر بعد</p></div><span class="btn disabled" aria-disabled="true">قريباً</span></article>
+<article class="download-card"><div class="app-mini">▶</div><div><h3>المشغل الرسمي</h3><p>سيتم الإعلان عنه إن كان مطلوباً</p></div><span class="btn disabled" aria-disabled="true">قريباً</span></article>
+</div>
+<p class="notice">تنبيه: لا توجد روابط تنزيل مفعّلة حالياً. لا تثبّت ملفات APK من مصادر مجهولة، واحرص على استخدام المحتوى وروابط البث المرخّصة واحترام حقوق أصحابها والقوانين المحلية.</p>
+</div></section>
+<section id="faq"><div class="wrap">
+<div class="section-head"><div class="eyebrow">أسئلة شائعة</div><h2>قبل أن تبدأ</h2></div>
+<div class="faqs">
+<article class="faq"><h3>كيف أحمّل YASINE TV؟</h3><p>زر التحميل غير مفعّل حالياً. ستُنشر روابط النسخة الرسمية هنا بعد جاهزيتها.</p></article>
+<article class="faq"><h3>هل التطبيق متوفر لأندرويد؟</h3><p>هذه الصفحة مهيأة لعرض نسخة أندرويد إذا تم إصدارها رسمياً.</p></article>
+<article class="faq"><h3>هل أحتاج إلى مشغل منفصل؟</h3><p>سيتم توضيح ذلك في معلومات الإصدار الرسمي إذا كان التطبيق يحتاج إلى مشغل إضافي.</p></article>
+<article class="faq"><h3>كيف أتأكد من سلامة رابط التحميل؟</h3><p>اعتمد الروابط المنشورة من المطوّر الرسمي فقط، وتجنب الملفات المعدّلة أو مجهولة المصدر.</p></article>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 YASINE TV — جميع الحقوق محفوظة<br>يُرجى احترام حقوق البث والقوانين المحلية. <a href="#top">العودة إلى الأعلى ↑</a></div></footer>
 </body>
 </html>
