@@ -170,18 +170,30 @@ footer a{color:#ff737c}
   .visual{min-height:275px}
 }
 
+
+/* Use the exact user-provided logo file without AI edits or filters */
+.logo-img{display:block;width:100%;height:100%;object-fit:contain;border-radius:inherit;filter:none!important}
+.mark{overflow:hidden;padding:0;background:#a90000}
+.logo-nav{width:100%;height:100%;object-fit:cover}
+.hero-icon{overflow:hidden;padding:0;background:transparent;border:0;box-shadow:0 18px 45px #ff171755}
+.logo-hero{object-fit:cover;border-radius:28px}
+.brand-tile{padding:0;overflow:hidden;width:min(100%,260px);aspect-ratio:1;border-radius:28px;background:#a90000}
+.logo-showcase{object-fit:cover}
+.app-mini{overflow:hidden;padding:0;background:#a90000}
+.logo-mini{object-fit:cover}
+
 </style>
 </head>
 <body>
 <header><div class="wrap nav">
-<a class="brand" href="#top"><span class="mark" aria-label="YASINE TV"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="logoRed" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff7777"/><stop offset="1" stop-color="#a90000"/></linearGradient></defs><path d="M32 4 55 17v30L32 60 9 47V17z" fill="url(#logoRed)" stroke="#ffb0b0" stroke-width="2"/><path d="M22 19h20L32 34z" fill="#fff"/><path d="M24 39h16" stroke="#fff" stroke-width="4" stroke-linecap="round"/><circle cx="32" cy="29" r="4" fill="#a90000"/></svg></span>YACINE <span>TV</span></a>
+<a class="brand" href="#top"><span class="mark"><img class="logo-img logo-nav" src="/logo.webp" alt="YACINE TV"></span>YACINE <span>TV</span></a>
 <nav aria-label="التنقل الرئيسي"><a href="#about">عن التطبيق</a><a href="#features">المميزات</a><a href="#screenshots">صور توضيحية</a><a href="#install">طريقة الاستخدام</a><a href="#download">التحميل</a></nav>
 <a class="nav-cta" href="#download">التطبيق</a>
 </div></header>
 <main id="top">
 <section class="hero wrap">
 <span class="pill">مرحباً بك في yasinetv</span>
-<div class="hero-icon" aria-label="شعار YASINE TV"><svg viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="heroRed" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff7777"/><stop offset=".55" stop-color="#ed1111"/><stop offset="1" stop-color="#790000"/></linearGradient></defs><path d="M60 7 105 33v54L60 113 15 87V33z" fill="url(#heroRed)" stroke="#ffd0d0" stroke-width="2"/><path d="M38 36h44L60 67z" fill="#fff"/><path d="M40 79h40" stroke="#fff" stroke-width="6" stroke-linecap="round"/><circle cx="60" cy="59" r="7" fill="#a90000"/></svg></div>
+<div class="hero-icon" aria-label="شعار YASINE TV"><img class="logo-img logo-hero" src="/logo.webp" alt="شعار YACINE TV"></div>
 <div class="eyebrow">تجربة رياضية منظمة</div>
 <h1>YACINE <span class="accent">TV</span></h1>
 <p class="lead">اكتشف واجهة YACINE TV الحمراء، وتصفح القنوات الرياضية والعربية من تصميم بسيط يناسب هاتفك. رابط تحميل التطبيق سيُضاف هنا فور تجهيز النسخة الرسمية.</p>
@@ -208,7 +220,7 @@ footer a{color:#ff737c}
 <div class="section-head"><div class="eyebrow">نظرة من الداخل</div><h2>واجهة مباشرة، بدون تشتيت</h2><p>تصميم توضيحي مستوحى من واجهة القنوات التي أرسلتها.</p></div>
 <div class="visuals">
 <div class="visual"><div class="phone-demo"><div class="phone-top">‹　 beIN SPORTS (244P)　⌕</div><div class="channel-grid"><div class="channel"><b>beIN <em>1</em></b><small>SPORTS</small><label>beIN SPORTS 1</label></div><div class="channel"><b>beIN <em>2</em></b><small>SPORTS</small><label>beIN SPORTS 2</label></div><div class="channel"><b>beIN <em>3</em></b><small>SPORTS</small><label>beIN SPORTS 3</label></div><div class="channel"><b>beIN <em>4</em></b><small>SPORTS</small><label>beIN SPORTS 4</label></div><div class="channel"><b>beIN <em>5</em></b><small>SPORTS</small><label>beIN SPORTS 5</label></div><div class="channel"><b>beIN <em>6</em></b><small>SPORTS</small><label>beIN SPORTS 6</label></div><div class="channel"><b>beIN <em>7</em></b><small>SPORTS</small><label>beIN SPORTS 7</label></div><div class="channel"><b>beIN <em>8</em></b><small>SPORTS</small><label>beIN SPORTS 8</label></div><div class="channel"><b>beIN <em>9</em></b><small>SPORTS</small><label>beIN SPORTS 9</label></div></div></div><strong>واجهة القنوات الرياضية</strong><small>بطاقات قنوات بتصميم قريب من التطبيق</small></div>
-<div class="visual"><div class="brand-preview"><div class="brand-tile">YACINE <b>TV</b></div><span>yasinetv</span><small>تطبيق ياسين تيفي</small></div><strong>هوية حمراء مميزة</strong><small>الشعار الأحمر وواجهة متناسقة</small></div>
+<div class="visual"><div class="brand-preview"><div class="brand-tile"><img class="logo-img logo-showcase" src="/logo.webp" alt="شعار YACINE TV"></div><span>yasinetv</span><small>تطبيق ياسين تيفي</small></div><strong>هوية حمراء مميزة</strong><small>الشعار الأحمر وواجهة متناسقة</small></div>
 </div>
 </div></section>
 <section id="install"><div class="wrap">
@@ -222,7 +234,7 @@ footer a{color:#ff737c}
 <section id="download"><div class="wrap">
 <div class="section-head"><div class="eyebrow">التحميل الرسمي</div><h2>حمّل نسختك عند توفرها</h2><p>روابط التحميل الرسمية ستظهر هنا بعد تجهيز التطبيق والتحقق من ملفات التوزيع.</p></div>
 <div class="download-grid">
-<article class="download-card"><div class="app-mini">⚽</div><div><h3>YASINE TV</h3><p>Android · APK · لم يُنشر بعد</p></div><span class="btn disabled" aria-disabled="true">قريباً</span></article>
+<article class="download-card"><div class="app-mini"><img class="logo-img logo-mini" src="/logo.webp" alt=""></div><div><h3>YASINE TV</h3><p>Android · APK · لم يُنشر بعد</p></div><span class="btn disabled" aria-disabled="true">قريباً</span></article>
 <article class="download-card"><div class="app-mini">▶</div><div><h3>المشغل الرسمي</h3><p>سيتم الإعلان عنه إن كان مطلوباً</p></div><span class="btn disabled" aria-disabled="true">قريباً</span></article>
 </div>
 
