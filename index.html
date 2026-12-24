@@ -82,6 +82,94 @@ footer{border-color:#651010}
 @media(max-width:560px){.hero-icon{width:108px;height:108px}.feature:hover,.step:hover,.faq:hover,.download-card:hover,.visual:hover{transform:translateY(-4px)}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal-ready .feature,.reveal-ready .step,.reveal-ready .faq,.reveal-ready .download-card,.reveal-ready .visual,.reveal-ready .section-head{opacity:1;transform:none}}
 
+
+/* YASINETV editorial redesign — stadium atmosphere, sharper hierarchy */
+:root{
+  --bg:#08090d;--panel:#15151b;--panel2:#1d1b22;--line:#392027;
+  --green:#ff343d;--muted:#b7b2ba;--white:#fff8f8;
+}
+body{
+  background:
+    radial-gradient(ellipse at 85% 0%,#4b0714 0,transparent 34%),
+    radial-gradient(ellipse at 5% 40%,#24070d 0,transparent 30%),
+    #08090d;
+  color:var(--white);
+}
+header{background:rgba(9,9,13,.86);border-bottom:1px solid #ffffff12}
+.nav{min-height:78px}
+.brand{letter-spacing:.3px}
+nav{gap:24px;color:#d0c8ce}
+nav a{transition:color .2s}
+.hero{
+  position:relative;isolation:isolate;overflow:hidden;
+  width:min(1240px,94%);margin:18px auto 0;padding:88px 22px 68px;
+  border:1px solid #ffffff18;border-radius:30px;
+  background:
+    linear-gradient(180deg,rgba(9,7,11,.42),rgba(9,7,11,.94) 88%),
+    linear-gradient(90deg,rgba(105,0,20,.42),rgba(8,8,12,.42)),
+    url("https://images.unsplash.com/photo-1599158150601-1417ebbaafdd?auto=format&fit=crop&w=2200&q=85") center 43%/cover;
+  box-shadow:0 25px 70px #0008,inset 0 1px 0 #ffffff18;
+}
+.hero:before{
+  content:"";position:absolute;inset:0;z-index:-1;opacity:.34;pointer-events:none;
+  background:radial-gradient(circle at 50% 15%,#ff263a 0,transparent 32%),linear-gradient(135deg,transparent 35%,#7d071d66 100%);
+}
+.hero:after{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.12;
+  background-image:linear-gradient(#ffffff18 1px,transparent 1px),linear-gradient(90deg,#ffffff18 1px,transparent 1px);
+  background-size:42px 42px;mask-image:linear-gradient(to bottom,#000,transparent 80%);
+}
+.hero-icon{width:116px;height:116px;margin:0 auto 20px;border-radius:29px}
+.hero h1{letter-spacing:-1.5px;text-shadow:0 8px 28px #000b}
+.hero .lead{color:#e3dce1;text-shadow:0 2px 12px #000}
+.pill{background:#240b12cc;border-color:#ff667455;color:#ff9aa2;backdrop-filter:blur(10px)}
+.eyebrow{letter-spacing:1.7px}
+.section-head{margin-bottom:38px}
+section{padding:76px 0}
+.feature,.step,.faq,.download-card,.visual{
+  background:linear-gradient(145deg,rgba(32,25,31,.98),rgba(17,15,20,.98));
+  border:1px solid #ffffff13;border-radius:22px;
+  box-shadow:0 14px 34px #0004;
+}
+.feature,.step{padding:27px;min-height:190px}
+.feature .ico{width:48px;height:48px;display:grid;place-items:center;border-radius:15px;
+  background:linear-gradient(145deg,#ff454f2c,#a9000018);border:1px solid #ff454f40}
+.feature h3,.step h3{font-size:19px}
+.feature p,.step p,.faq p{line-height:1.9}
+.visual{min-height:320px;padding:25px}
+.visual:first-child{background:
+  linear-gradient(180deg,#100a0d22,#0b090df2),
+  url("https://images.unsplash.com/photo-1599158150601-1417ebbaafdd?auto=format&fit=crop&w=1100&q=80") center/cover}
+.visual:nth-child(2){background:radial-gradient(circle at 50% 28%,#64111d,#1b1017 66%)}
+.phone-demo{border-color:#050507;box-shadow:0 22px 50px #000b}
+.channel{border-color:#a51b2c}
+.channel b,.channel small{color:#a90018}
+.channel small{background:#a90018;color:#fff}
+.brand-tile{background:linear-gradient(145deg,#ff434d,#85000e)}
+.brand-tile b{color:#99000d}
+.download-card{padding:25px}
+.download-card .btn.disabled{background:#30252b;color:#c8b8bf;box-shadow:none;border:1px solid #ffffff18}
+.app-mini{border-radius:18px}
+.faq{padding:22px 25px}
+footer{background:#07070a;border-top:1px solid #ffffff12;color:#9b929a}
+footer a{color:#ff737c}
+.nav-cta,.btn{border-radius:14px}
+.btn{padding:13px 21px}
+.btn.secondary{background:#ffffff0b;border-color:#ffffff2b}
+.btn:hover,.nav-cta:hover{box-shadow:0 12px 30px #ed001f55}
+@media(max-width:800px){
+  .hero{width:94%;padding:72px 18px 56px}
+  .nav{min-height:68px}
+}
+@media(max-width:560px){
+  .hero{margin-top:8px;border-radius:22px;padding:58px 16px 44px;background-position:55% center}
+  .hero-icon{width:100px;height:100px}
+  .lead{max-width:34ch}
+  section{padding:55px 0}
+  .feature,.step{min-height:0}
+  .visual{min-height:275px}
+}
+
 </style>
 </head>
 <body>
@@ -149,7 +237,7 @@ footer{border-color:#651010}
 </div>
 </div></section>
 </main>
-<footer><div class="wrap">© 2026 yasinetv · YACINE TV — جميع الحقوق محفوظة<br>الموقع الرسمي التعريفي لـ yasinetv. <a href="#top">العودة إلى الأعلى ↑</a></div></footer>
+<footer><div class="wrap">© 2026 yasinetv · YACINE TV — جميع الحقوق محفوظة<br>الموقع الرسمي التعريفي لـ yasinetv. صورة الملعب: <a href="https://unsplash.com/photos/a-crowded-stadium-at-night-during-a-soccer-match-AcICnuxS7q0" target="_blank" rel="noopener">Unsplash</a>. <a href="#top">العودة إلى الأعلى ↑</a></div></footer>
 
 <script>
 (() => {
